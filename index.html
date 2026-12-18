@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca · Área do leitor</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="cartao login">
+    <p class="etiqueta">Biblioteca · Área do leitor</p>
+    <h1>Consulte seus empréstimos</h1>
+    <p>Informe seu código de leitor para visualizar os livros emprestados e as datas de devolução.</p>
+    <form action="/login" method="POST">
+      <label for="codigo">Código do leitor</label>
+      <input id="codigo" name="codigo" inputmode="numeric" placeholder="Ex.: 1001" required autofocus>
+      <button type="submit">Consultar empréstimos</button>
+    </form>
+    <p class="ajuda">Acesso de demonstração: código <strong>1001</strong> ou <strong>1002</strong>.</p>
+    <p id="mensagem" role="status"></p>
+  </main>
+</body>
+</html>

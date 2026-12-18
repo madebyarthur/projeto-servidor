@@ -1,0 +1,54 @@
+[
+    {
+        "codigo": "1001",
+        "nome": "Mariana Silva",
+        "emprestimos": [
+            {
+                "livro": "O Pequeno Príncipe",
+                "autor": "Antoine de Saint-Exupéry",
+                "dataEmprestimo": "02/12/2026",
+                "dataDevolucao": "16/12/2026",
+                "devolvido": false
+            },
+            {
+                "livro": "Dom Casmurro",
+                "autor": "Machado de Assis",
+                "dataEmprestimo": "25/11/2026",
+                "dataDevolucao": "09/12/2026",
+                "devolvido": false
+            },
+            {
+                "livro": "A Hora da Estrela",
+                "autor": "Clarice Lispector",
+                "dataEmprestimo": "10/11/2026",
+                "dataDevolucao": "24/11/2026",
+                "devolvido": true
+            }
+        ]
+    },
+    {
+        "codigo": "1002",
+        "nome": "Pedro Henrique",
+        "emprestimos": [
+            {
+                "livro": "1984",
+                "autor": "George Orwell",
+                "dataEmprestimo": "04/12/2026",
+                "dataDevolucao": "18/12/2026",
+                "devolvido": false
+            },
+            {
+                "livro": "Capitães da Areia",
+                "autor": "Jorge Amado",
+                "dataEmprestimo": "20/11/2026",
+                "dataDevolucao": "04/12/2026",
+                "devolvido": true
+            }
+        ]
+    },
+    {
+        "codigo": "1003",
+        "nome": "Ana Costa",
+        "emprestimos": []
+    }
+]

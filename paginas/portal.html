@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus empréstimos</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Biblioteca · Área do leitor</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>Código do leitor: {{CODIGO}}</p>
+    <section class="resumo">
+      <div class="indicador">Total de empréstimos<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Livros com você<strong>{{ATIVOS}}</strong></div>
+      <div class="indicador">Devoluções pendentes<strong>{{PENDENTES}}</strong></div>
+    </section>
+    <h2>Histórico de empréstimos</h2>
+    {{CONTEUDO}}
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
